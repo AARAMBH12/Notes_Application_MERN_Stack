@@ -79,7 +79,7 @@ The backend uses:
 ```text
 mongodb://127.0.0.1:27017/noteApp
 ```
-If MongoDB is not running, the app will not be able to load notes or user data.
+
 
 ## 👤 How to Use
 - Sign up for a new account or log in
